@@ -68,14 +68,14 @@ function Module({ id, plan, off, hello }: { id: Id; plan: Plan; off: boolean; he
     case "hello":
       return (
         <div>
-          <h4>{hello}</h4>
+          <h3>{hello}</h3>
           <p>It’s dark by five here and the windows are fogging up. A good week to do less in the evening, and to do it on purpose.</p>
         </div>
       );
     case "essay":
       return (
         <div>
-          <h4>On leaving a lamp on</h4>
+          <h3>On leaving a lamp on</h3>
           <p>My grandmother kept one lamp lit in the hall. It wasn’t for burglars, and it wasn’t for us. She said a house needs somewhere for the day to end up.</p>
           <p>I’ve started doing the same. At ten I turn off everything but the small one by the coats, and the rooms seem to take the hint.</p>
           <span className={s.fake}>Read the rest</span>
@@ -84,7 +84,7 @@ function Module({ id, plan, off, hello }: { id: Id; plan: Plan; off: boolean; he
     case "wind":
       return (
         <div className={s.mWind}>
-          <h4>Tonight, from {clock(plan.sleep - plan.minutes)}</h4>
+          <h3>Tonight, from {clock(plan.sleep - plan.minutes)}</h3>
           <ul>
             {routine(plan).map((x) => (
               <li key={x.title}>
@@ -101,7 +101,7 @@ function Module({ id, plan, off, hello }: { id: Id; plan: Plan; off: boolean; he
     case "breath":
       return (
         <div className={s.mBreath}>
-          <h4>Before you scroll on</h4>
+          <h3>Before you scroll on</h3>
           <p>In while you read this line.</p>
           <p>And out, more slowly, all the way to the end of this one.</p>
         </div>
@@ -131,14 +131,14 @@ function Module({ id, plan, off, hello }: { id: Id; plan: Plan; off: boolean; he
               </g>
             ))}
           </Pic>
-          <h4>Chamomile oat milk</h4>
+          <h3>Chamomile oat milk</h3>
           <p>Warm a mug of oat milk with a spoon of dried chamomile and a little honey. Don’t let it boil. Strain, sit down, drink it before it cools.</p>
         </div>
       );
     case "sky":
       return (
         <div className={s.mSky}>
-          <h4>The moon this week</h4>
+          <h3>The moon this week</h3>
           <div>
             {(["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"] as const).map((d, i) => (
               <span key={d}>
@@ -161,7 +161,7 @@ function Module({ id, plan, off, hello }: { id: Id; plan: Plan; off: boolean; he
             <path d="M19 15l15 9-15 9Z" className={s.tri} />
           </svg>
           <div>
-            <h4>Rain on a tin roof</h4>
+            <h3>Rain on a tin roof</h3>
             <p>Forty minutes, recorded in a shed near the coast.</p>
           </div>
         </div>
@@ -169,14 +169,14 @@ function Module({ id, plan, off, hello }: { id: Id; plan: Plan; off: boolean; he
     case "ask":
       return (
         <div>
-          <h4>“Does it count if I fall asleep halfway?”</h4>
+          <h3>“Does it count if I fall asleep halfway?”</h3>
           <p>Yes. That’s the best way to not finish something.</p>
         </div>
       );
     case "reads":
       return (
         <div>
-          <h4>Three small links</h4>
+          <h3>Three small links</h3>
           <ul className={s.links}>
             <li>How to darken a room with things you own</li>
             <li>A radio play about a lighthouse</li>
@@ -193,7 +193,7 @@ function Module({ id, plan, off, hello }: { id: Id; plan: Plan; off: boolean; he
             <path d="M136 108c80-16 250-18 328 0M136 168c80 14 250 14 328 0" stroke="#e8f5ee" strokeWidth="3" strokeDasharray="9 7" fill="none" />
             <path d="M480 122h34v32h-34z" fill="#fbf5e6" />
           </Pic>
-          <h4>Linen eye pillow, €24</h4>
+          <h3>Linen eye pillow, €24</h3>
           <p>Filled with flax seed. Sage or midnight. Back after three months.</p>
           <span className={s.fake}>See the pillow</span>
         </div>

@@ -424,7 +424,7 @@ export function Onboarding() {
         </div>
       </form>
 
-      <aside className={s.spoken} aria-label="Screen reader preview">
+      <div role="group" className={s.spoken} aria-label="Screen reader preview">
         <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
           <path d="M8 19v10h8l11 9V10L16 19Z" fill="currentColor" />
           <path d="M33 17c4 4 4 10 0 14M38 11c8 7 8 19 0 26" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="round" />
@@ -432,7 +432,7 @@ export function Onboarding() {
         <h4>What a screen reader hears</h4>
         <p>{spoken}</p>
         <small>An approximation. Wording varies between NVDA and VoiceOver.</small>
-      </aside>
+      </div>
     </div>
   );
 }

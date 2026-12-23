@@ -354,35 +354,35 @@
   height: 100%;
   overflow: visible;
 }
-.halo path {
+.halo use {
   fill: none;
   stroke: var(--bg);
   stroke-linecap: round;
   stroke-linejoin: round;
   transition: stroke 0.9s;
 }
-.halo path[data-solid] {
+.halo use[data-solid] {
   fill: var(--bg);
 }
 .wash {
   transform: translate(7px, 6px);
 }
-.wash path[data-fill="leaf"] { fill: var(--leaf); }
-.wash path[data-fill="petal"] { fill: var(--petal); }
-.wash path[data-fill="core"] { fill: var(--core); }
-.ink path {
+.wash use[data-fill="leaf"] { fill: var(--leaf); }
+.wash use[data-fill="petal"] { fill: var(--petal); }
+.wash use[data-fill="core"] { fill: var(--core); }
+.ink use {
   fill: none;
   stroke: var(--ink);
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .draw .ink path,
-  .draw .halo path {
+  .draw .ink use,
+  .draw .halo use {
     stroke-dasharray: 1 1;
     animation: ink 1.5s cubic-bezier(0.5, 0, 0.2, 1) var(--at) backwards;
   }
-  .draw .wash path {
+  .draw .wash use {
     animation: wash 1.1s ease-out var(--at) backwards;
   }
 }

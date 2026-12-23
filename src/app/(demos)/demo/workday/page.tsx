@@ -1,12 +1,22 @@
 import type { Metadata } from "next";
-import { M_PLUS_Rounded_1c } from "next/font/google";
+import localFont from "next/font/local";
 import { DemoBar } from "@/demos/DemoBar";
 import { Face, Icon, Logo } from "@/demos/workday/art";
 import { Prototype } from "@/demos/workday/Prototype";
 import { BigButton, Drawer } from "@/demos/workday/Toys";
 import s from "@/demos/workday/page.module.css";
 
-const rounded = M_PLUS_Rounded_1c({ subsets: ["latin"], weight: ["500", "700", "800", "900"], variable: "--tt-font", display: "swap" });
+// Latin files only (SIL OFL): next/font/google would copy ~500 Japanese slices into the static export.
+const rounded = localFont({
+  src: [
+    { path: "../../../../demos/workday/fonts/mplus-rounded-latin-500.woff2", weight: "500" },
+    { path: "../../../../demos/workday/fonts/mplus-rounded-latin-700.woff2", weight: "700" },
+    { path: "../../../../demos/workday/fonts/mplus-rounded-latin-800.woff2", weight: "800" },
+    { path: "../../../../demos/workday/fonts/mplus-rounded-latin-900.woff2", weight: "900" },
+  ],
+  variable: "--tt-font",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: { absolute: "Twotap — concept by DotGrey Digital" },
@@ -105,7 +115,7 @@ export default function Page() {
             <a href="#button">The button</a>
           </nav>
         </header>
-        <main id="top">
+        <div id="top">
           <section aria-labelledby="tt-h1">
             <Prototype>
               <h1 id="tt-h1">Approvals in two taps.</h1>
@@ -115,9 +125,10 @@ export default function Page() {
               </p>
             </Prototype>
           </section>
-        </main>
+        </div>
       </div>
 
+      <main>
       <section id="before" className={s.paths}>
         <div className={s.wide}>
           <h2>It used to take four taps and two screens nobody could name.</h2>
@@ -267,6 +278,7 @@ export default function Page() {
           </a>
         </div>
       </section>
+      </main>
 
       <footer className={s.footer}>
         <span className={s.brand}>

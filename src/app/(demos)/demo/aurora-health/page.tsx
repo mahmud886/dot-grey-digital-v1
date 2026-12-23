@@ -1,12 +1,17 @@
 import type { Metadata } from "next";
-import { Zen_Maru_Gothic } from "next/font/google";
+import localFont from "next/font/local";
 import { DemoBar } from "@/demos/DemoBar";
 import { Aurora } from "@/demos/aurora-health/Aurora";
 import s from "@/demos/aurora-health/page.module.css";
 
-const zen = Zen_Maru_Gothic({
-  subsets: ["latin", "latin-ext"],
-  weight: ["300", "400", "500", "700"],
+// Latin files only (SIL OFL): next/font/google would copy ~500 Japanese slices into the static export.
+const zen = localFont({
+  src: [
+    { path: "../../../../demos/aurora-health/fonts/zen-maru-latin-300.woff2", weight: "300" },
+    { path: "../../../../demos/aurora-health/fonts/zen-maru-latin-400.woff2", weight: "400" },
+    { path: "../../../../demos/aurora-health/fonts/zen-maru-latin-500.woff2", weight: "500" },
+    { path: "../../../../demos/aurora-health/fonts/zen-maru-latin-700.woff2", weight: "700" },
+  ],
   variable: "--font-au",
   display: "swap",
 });

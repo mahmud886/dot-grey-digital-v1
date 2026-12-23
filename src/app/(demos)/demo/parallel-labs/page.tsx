@@ -53,7 +53,7 @@ export default function Page() {
             <a href="#door">Two jobs</a>
           </nav>
         </header>
-        <main id="top" className={s.heroBody}>
+        <div id="top" className={s.heroBody}>
           <div className={s.heroText}>
             <h1>You left on Tuesday. The project didn’t.</h1>
             <div>
@@ -67,9 +67,10 @@ export default function Page() {
             </div>
           </div>
           <Timelines />
-        </main>
+        </div>
       </div>
 
+      <main>
       <section id="workspace" className={s.work}>
         <div className={s.wide}>
           <div className={s.pair}>
@@ -194,6 +195,7 @@ export default function Page() {
           </a>
         </div>
       </section>
+      </main>
 
       <footer className={s.footer}>
         <span className={s.brand}>

@@ -84,7 +84,7 @@ function Context({ r }: { r: Request }) {
 function Status({ mine }: { mine: Mine[] }) {
   return (
     <div className={s.screen}>
-      <h3 className={s.title}>Your requests</h3>
+      <h2 className={s.title}>Your requests</h2>
       <ul className={s.mine}>
         {mine.map((m) => (
           <li key={m.id}>
@@ -117,7 +117,7 @@ function Submit({ onSend }: { onSend: (kind: Kind, what: string) => void }) {
         onSend(kind, what);
       }}
     >
-      <h3 className={s.title}>Ask for something</h3>
+      <h2 className={s.title}>Ask for something</h2>
       <div className={s.kinds} role="group" aria-label="Type of request">
         {(["Leave", "Expense", "Overtime"] as const).map((k) => (
           <button key={k} type="button" aria-pressed={k === kind} onClick={() => setKind(k)}>
@@ -279,7 +279,7 @@ export function Prototype({ children }: { children: React.ReactNode }) {
             )}
             {tab === "approve" && !current && left.length > 0 && (
               <div className={s.screen}>
-                <h3 className={s.title}>{left.length === 1 ? "1 person is waiting" : `${left.length} people are waiting`}</h3>
+                <h2 className={s.title}>{left.length === 1 ? "1 person is waiting" : `${left.length} people are waiting`}</h2>
                 <ul className={s.queue}>
                   {left.map((r) => (
                     <li key={r.id}>
@@ -313,7 +313,7 @@ export function Prototype({ children }: { children: React.ReactNode }) {
                   <path d="M71 83c2-13 21-12 22 1-7 0-12-1-14-4Z" fill="#3a1020" />
                   <path d="M94 94c18 10 44 12 64 0" stroke="#2e7f9f" strokeWidth="13" strokeLinecap="round" fill="none" />
                 </svg>
-                <h3 className={s.title}>Everyone has an answer</h3>
+                <h2 className={s.title}>Everyone has an answer</h2>
                 <p>New requests land here. Until one does, there is nothing to look at.</p>
                 <button type="button" className={s.again} data-again onClick={reset}>
                   Bring the queue back
