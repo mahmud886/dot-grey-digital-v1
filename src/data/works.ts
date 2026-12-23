@@ -16,9 +16,11 @@ export type Work = {
   challenge: string;
   solution: string;
   stats: WorkStat[];
-  quote: { text: string; author: string; role: string };
-  duration: string;
-  team: string;
+  /** Live product, when there is one. Projects without it link to their concept page (src/demos). */
+  url?: string;
+  quote?: { text: string; author: string; role: string };
+  duration?: string;
+  team?: string;
   role: string;
   tools: string[];
   deliverables: string[];

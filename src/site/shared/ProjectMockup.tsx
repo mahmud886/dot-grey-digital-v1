@@ -8,6 +8,8 @@
  * is mixed from ink and paper so the same mockup reads in light and dark themes.
  */
 import type { CSSProperties, ReactNode } from "react";
+import Image from "next/image";
+import { SHOTS } from "./shots";
 import { MOCKUPS, type MockupKind } from "./mockups";
 
 type Props = {
@@ -1012,6 +1014,14 @@ function EmailFrames({ c, slug, frame, mm }: { c: C; slug: string; frame: number
 /* --- Component ------------------------------------------------------------- */
 
 export function ProjectMockup({ slug, frame = 0, ink = "#0a0a0a", paper = "#ffffff", accent, ratio = 1.6, label = true, className, style, title }: Props) {
+  const shot = SHOTS[slug]?.[((frame % 4) + 4) % 4];
+  if (shot) {
+    return (
+      <span className={className} data-shot="" style={{ position: "relative", display: "block", width: "100%", aspectRatio: ratio, overflow: "hidden", ...style }}>
+        <Image src={shot.src} alt={title ? shot.alt : ""} fill sizes="(min-width: 900px) 60vw, 100vw" style={{ objectFit: "cover", objectPosition: "top" }} />
+      </span>
+    );
+  }
   const data = MOCKUPS[slug];
   const c: C = {
     ink,

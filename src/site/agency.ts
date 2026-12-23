@@ -186,7 +186,7 @@ export const sectors: Sector[] = [
   { id: "saas", name: "SaaS & workplace tools", slugs: ["workday", "parallel-labs"], problems: ["Onboarding that loses people", "Dashboards nobody opens", "Research tools used two hours a week"] },
   { id: "health", name: "Healthcare", slugs: ["medicove-intl", "aurora-health"], problems: ["Accessible patient journeys", "Regulated, segmented communication", "Clinician time spent on admin"] },
   { id: "fintech", name: "Finance", slugs: ["fintech-pro"], problems: ["Dense data made legible", "Trust and security in every screen", "Reporting that runs itself"] },
-  { id: "retail", name: "Retail & consumer brands", slugs: ["verda-botanics", "kestrel-athletics"], problems: ["Campaign systems for many segments", "Identities that work on screen and on a label", "Personalisation without a big team"] },
+  { id: "retail", name: "Retail & consumer brands", slugs: ["parts-pilot", "verda-botanics", "kestrel-athletics"], problems: ["Selling when the network drops", "Campaign systems for many segments", "Identities that work on screen and on a label", "Personalisation without a big team"] },
   { id: "hospitality", name: "Food & hospitality", slugs: ["hakkas-dine"], problems: ["Booking and ordering in one flow", "Operations that scale past one location", "Payments and delivery integrations"] },
   { id: "logistics", name: "Logistics", slugs: ["northline-logistics"], problems: ["Brands that need to stay quiet and durable", "Tracking data turned into decisions", "Paperwork automated end to end"] },
 ];

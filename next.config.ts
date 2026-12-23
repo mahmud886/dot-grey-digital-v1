@@ -47,6 +47,10 @@ const nextConfig: NextConfig = {
           source: "/logo.:ext(svg|png)",
           headers: [{ key: "Cache-Control", value: "public, max-age=2592000, stale-while-revalidate=86400" }],
         },
+        {
+          source: "/shots/:path*",
+          headers: [{ key: "Cache-Control", value: "public, max-age=2592000, stale-while-revalidate=86400" }],
+        },
       ];
     },
   }),

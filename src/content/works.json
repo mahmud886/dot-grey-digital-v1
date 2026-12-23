@@ -8,6 +8,73 @@
   ],
   "works": [
     {
+      "slug": "parts-pilot",
+      "title": "PartsPilot",
+      "year": "2026",
+      "category": "Web",
+      "client": "PartsPilot",
+      "summary": "Shop and garage software for car and motorcycle parts sellers, built to keep billing when the internet stops.",
+      "tags": [
+        "SaaS",
+        "Point of sale",
+        "Offline-first"
+      ],
+      "services": [
+        "Product Design",
+        "Web Development",
+        "Custom Software"
+      ],
+      "url": "https://getpartspilot.com",
+      "challenge": "A parts shop sells from a counter, a stockroom and often a garage, usually with a paper ledger or a spreadsheet between them. Connections drop, two counters can sell the same last item, and staff should not see what the owner paid for it.",
+      "solution": "One system for all three. The counter scans, bills and prints a Bangla receipt, and keeps working offline until the connection returns. Garage jobs sell their parts as normal sales, so stock stays true. Cost and profit are removed on the server before anything reaches a staff screen.",
+      "stats": [
+        {
+          "value": "35",
+          "label": "Admin screens"
+        },
+        {
+          "value": "5",
+          "label": "Languages, Bangla included"
+        },
+        {
+          "value": "5",
+          "label": "Staff roles with permissions"
+        }
+      ],
+      "role": "Product design & engineering",
+      "tools": [
+        "Next.js",
+        "TypeScript",
+        "PWA"
+      ],
+      "deliverables": [
+        "Point-of-sale counter with barcode and camera scan",
+        "Inventory with rack, bin and low-stock alerts",
+        "Garage job cards and bay board",
+        "Roles, approvals and audit trail",
+        "Marketing site in five languages"
+      ],
+      "approach": [
+        {
+          "title": "Start at the counter",
+          "body": "The sale comes first: scan or search by bike model, split cash and bKash, print a 58 or 80 mm receipt."
+        },
+        {
+          "title": "Assume the network fails",
+          "body": "Sales are saved on the device first and sync when the internet returns. Stock cannot go negative, even with two counters open."
+        },
+        {
+          "title": "Give each role its own view",
+          "body": "Owner, manager, sales, inventory and mechanic each see what their job needs. Nothing is deleted; corrections are reversals with approval."
+        },
+        {
+          "title": "Let people try it",
+          "body": "The website has a working counter: add parts to a bill and watch the total and the stock change before signing up."
+        }
+      ],
+      "outcome": "PartsPilot is live, with a 14-day trial and plans for a single counter, a shop with a garage, and larger businesses."
+    },
+    {
       "slug": "workday",
       "title": "Workday",
       "year": "2025",

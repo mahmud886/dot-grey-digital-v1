@@ -2042,8 +2042,19 @@
   grid-row: 1 / 3;
 }
 
-.galA svg {
+.galA svg,
+.galA [data-shot] {
   height: 100% !important;
+}
+
+.visit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 22px;
+  margin-top: clamp(20px, 2vw, 28px);
+  color: var(--muted);
+  font-size: 0.9375rem;
 }
 
 .next {

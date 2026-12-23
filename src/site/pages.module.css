@@ -1696,31 +1696,8 @@
 }
 
 .skills li {
-  display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) 2.5rem;
-  align-items: center;
-  gap: 1rem;
   padding: 0.95rem 0;
   border-bottom: 1px solid var(--line);
-}
-
-.skillBar {
-  position: relative;
-  height: 1px;
-  background: var(--line);
-}
-
-.skillBar i {
-  position: absolute;
-  inset: -1px auto -1px 0;
-  background: var(--accent);
-}
-
-.skillValue {
-  text-align: right;
-  font-size: 0.875rem;
-  color: var(--grey);
-  font-variant-numeric: tabular-nums;
 }
 
 /* Journal */

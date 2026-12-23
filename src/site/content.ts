@@ -113,4 +113,4 @@ export function workColor(slug: string) {
   return WORK_COLORS[slug] ?? "#444444";
 }
 
-export const featuredWorks = works.slice(0, 6);
+export const featuredWorks = works.slice(0, 7);

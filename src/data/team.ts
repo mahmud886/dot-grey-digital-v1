@@ -1,6 +1,6 @@
 import data from "@/content/team.json";
 
-export type Skill = { label: string; value: number };
+export type Skill = { label: string };
 
 export type Member = {
   slug: string;

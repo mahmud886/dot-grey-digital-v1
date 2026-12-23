@@ -16,13 +16,13 @@ export default function WorkPage() {
     <main className={s.pg}>
       <PageHead
         head="Shipped."
-        label="Work — 2023 to 2025"
+        label="Work — 2023 to 2026"
         title={
           <>
             Ambition, <Em>in practice.</Em>
           </>
         }
-        lead="Nine projects, each with the one number the client cared about most."
+        lead="Ten projects, each with the one number the client cared about most."
       />
       <section className={`${s.wrap} ${s.sectionTight}`}>
         <WorkIndex

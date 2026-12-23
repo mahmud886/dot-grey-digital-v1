@@ -1,29 +1,73 @@
 {
   "team": [
     {
-      "slug": "arif-hasan",
-      "name": "Arif Hasan",
-      "role": "Founder & Design Director",
+      "slug": "sabbir-shuvo",
+      "name": "Sabbir Shuvo",
+      "role": "Partner & Head of Business",
       "bio": [
-        "Started DotGrey in 2019 after years split between a network agency and an in-house product team, which is where the studio's dislike of account layers comes from.",
-        "Leads creative direction across design and engineering, and still runs the first workshop on every engagement."
+        "Leads the business side of DotGrey: partnerships, proposals and the first conversation about what a project is really for.",
+        "Makes sure every engagement starts with a clear scope, a fair price and a goal both sides can measure."
       ],
       "skills": [
         {
-          "label": "Creative Direction",
-          "value": 95
+          "label": "Business Strategy"
         },
         {
-          "label": "Product Strategy",
-          "value": 90
+          "label": "Partnerships"
         },
         {
-          "label": "Brand Systems",
-          "value": 88
+          "label": "Proposals & Scoping"
         },
         {
-          "label": "Workshop Facilitation",
-          "value": 92
+          "label": "Client Relationships"
+        }
+      ],
+      "socials": []
+    },
+    {
+      "slug": "joel-boh",
+      "name": "Joel Boh",
+      "role": "Partner & Head of Growth",
+      "bio": [
+        "Leads growth: how DotGrey reaches new clients and markets, and how the products we build find their audience.",
+        "Works with clients on positioning, launch and the numbers that show whether it is working."
+      ],
+      "skills": [
+        {
+          "label": "Growth Strategy"
+        },
+        {
+          "label": "Positioning"
+        },
+        {
+          "label": "Go-to-Market"
+        },
+        {
+          "label": "New Markets"
+        }
+      ],
+      "socials": []
+    },
+    {
+      "slug": "iqbal-mahmud",
+      "name": "Iqbal Mahmud",
+      "role": "Head of Engineering",
+      "bio": [
+        "Leads engineering across web, mobile and custom software, from architecture to the release that reaches users.",
+        "Sets the technical direction and the standards for code, performance and testing that every project ships with."
+      ],
+      "skills": [
+        {
+          "label": "System Architecture"
+        },
+        {
+          "label": "Web & Mobile Engineering"
+        },
+        {
+          "label": "Code Quality"
+        },
+        {
+          "label": "Technical Leadership"
         }
       ],
       "socials": []
@@ -38,20 +82,64 @@
       ],
       "skills": [
         {
-          "label": "Product Design",
-          "value": 93
+          "label": "Product Design"
         },
         {
-          "label": "User Research",
-          "value": 90
+          "label": "User Research"
         },
         {
-          "label": "Design Systems",
-          "value": 92
+          "label": "Design Systems"
         },
         {
-          "label": "Accessibility",
-          "value": 88
+          "label": "Accessibility"
+        }
+      ],
+      "socials": []
+    },
+    {
+      "slug": "farhan-kabir",
+      "name": "Farhan Kabir",
+      "role": "Senior Frontend Engineer",
+      "bio": [
+        "Turns designs into fast, accessible interfaces in React and Next.js, down to the last hover state.",
+        "Looks after the component libraries that keep design and code saying the same thing."
+      ],
+      "skills": [
+        {
+          "label": "React & Next.js"
+        },
+        {
+          "label": "TypeScript"
+        },
+        {
+          "label": "Accessibility"
+        },
+        {
+          "label": "Motion & Interaction"
+        }
+      ],
+      "socials": []
+    },
+    {
+      "slug": "tasnim-akter",
+      "name": "Tasnim Akter",
+      "role": "Frontend Engineer",
+      "bio": [
+        "Builds responsive web and React Native screens, and tests them on the phones people actually own.",
+        "Keeps an eye on loading speed and layout on small screens."
+      ],
+      "skills": [
+        {
+          "label": "React Native"
+        },
+        {
+          "label": "CSS & Design Systems"
+        },
+        {
+          "label": "Responsive Layout"
+        },
+        {
+          "label": "UI Testing"
         }
       ],
       "socials": []
@@ -59,27 +147,47 @@
     {
       "slug": "tanvir-ahmed",
       "name": "Tanvir Ahmed",
-      "role": "Head of Engineering",
+      "role": "Senior Backend Engineer",
       "bio": [
-        "Owns architecture across web apps, mobile and custom software: TypeScript and Node on the front, Python and PostgreSQL where the data lives.",
-        "Set the studio's performance and testing standards, and reviews every release before it reaches a client's users."
+        "Designs services and data models for web apps, mobile and custom software: TypeScript and Node at the edge, Python and PostgreSQL where the data lives.",
+        "Reviews how each system behaves under load and what happens when a part of it fails."
       ],
       "skills": [
         {
-          "label": "System Architecture",
-          "value": 94
+          "label": "System Architecture"
         },
         {
-          "label": "TypeScript & Node",
-          "value": 95
+          "label": "TypeScript & Node"
         },
         {
-          "label": "Cloud & DevOps",
-          "value": 88
+          "label": "Cloud & DevOps"
         },
         {
-          "label": "Performance",
-          "value": 90
+          "label": "Performance"
+        }
+      ],
+      "socials": []
+    },
+    {
+      "slug": "rakib-hossain",
+      "name": "Rakib Hossain",
+      "role": "Backend Engineer",
+      "bio": [
+        "Builds the APIs, databases and background jobs behind our web and mobile products.",
+        "Works on data models, payments and the queues that keep working when a connection drops."
+      ],
+      "skills": [
+        {
+          "label": "Node.js & Python"
+        },
+        {
+          "label": "PostgreSQL"
+        },
+        {
+          "label": "API Design"
+        },
+        {
+          "label": "Queues & Jobs"
         }
       ],
       "socials": []
@@ -94,20 +202,16 @@
       ],
       "skills": [
         {
-          "label": "Workflow Automation",
-          "value": 94
+          "label": "Workflow Automation"
         },
         {
-          "label": "API Integrations",
-          "value": 92
+          "label": "API Integrations"
         },
         {
-          "label": "n8n & Temporal",
-          "value": 88
+          "label": "n8n & Temporal"
         },
         {
-          "label": "Monitoring",
-          "value": 86
+          "label": "Monitoring"
         }
       ],
       "socials": []
@@ -122,20 +226,16 @@
       ],
       "skills": [
         {
-          "label": "Data Engineering",
-          "value": 90
+          "label": "Data Engineering"
         },
         {
-          "label": "Machine Learning",
-          "value": 88
+          "label": "Machine Learning"
         },
         {
-          "label": "LLM Applications",
-          "value": 89
+          "label": "LLM Applications"
         },
         {
-          "label": "Evaluation & MLOps",
-          "value": 85
+          "label": "Evaluation & MLOps"
         }
       ],
       "socials": []
@@ -150,20 +250,16 @@
       ],
       "skills": [
         {
-          "label": "Project Delivery",
-          "value": 93
+          "label": "Project Delivery"
         },
         {
-          "label": "Client Communication",
-          "value": 94
+          "label": "Client Communication"
         },
         {
-          "label": "Planning",
-          "value": 90
+          "label": "Planning"
         },
         {
-          "label": "Process Design",
-          "value": 87
+          "label": "Process Design"
         }
       ],
       "socials": []

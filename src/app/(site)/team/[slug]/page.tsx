@@ -70,11 +70,7 @@ export default async function MemberPage({ params }: PageProps<"/team/[slug]">) 
           <ul className={s.skills}>
             {m.skills.map((k) => (
               <li key={k.label}>
-                <span>{k.label}</span>
-                <span className={s.skillBar} aria-hidden="true">
-                  <i style={{ width: `${k.value}%` }} />
-                </span>
-                <span className={s.skillValue}>{k.value}</span>
+                {k.label}
               </li>
             ))}
           </ul>

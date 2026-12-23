@@ -3,6 +3,8 @@ import { pageMeta } from "@/site/meta";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getNextWork, getWorkBySlug, works } from "@/site/content";
+import { demoPath } from "@/demos/registry";
+import { ArrowUpRight } from "@/site/shared/Arrow";
 import { ProjectMockup } from "@/site/shared/ProjectMockup";
 import { Footer, SecHead, Stop } from "@/site/Chrome";
 import { TrackView } from "@/site/analytics/Analytics";
@@ -24,6 +26,7 @@ export default async function CasePage({ params }: PageProps<"/work/[slug]">) {
   const w = getWorkBySlug(slug);
   if (!w) notFound();
   const next = getNextWork(slug);
+  const demo = demoPath(slug);
   const nextIndex = works.findIndex((x) => x.slug === next.slug);
 
   return (
@@ -61,7 +64,7 @@ export default async function CasePage({ params }: PageProps<"/work/[slug]">) {
                 ["Role", w.role],
                 ["Duration", w.duration],
                 ["Team", w.team],
-              ].map(([k, v]) => (
+              ].flatMap(([k, v]) => (v ? [[k, v]] : [])).map(([k, v]) => (
                 <div key={k}>
                   <dt>{k}</dt>
                   <dd>{v}</dd>
@@ -72,8 +75,22 @@ export default async function CasePage({ params }: PageProps<"/work/[slug]">) {
         </section>
 
         <div className={`${s.wrap} ${s.caseHeroArt}`}>
-          <ProjectMockup slug={w.slug} ink="var(--art-a-ink)" paper="var(--art-a-paper)" ratio={2} title={`${w.title} — key visual`} />
+          <ProjectMockup slug={w.slug} ink="var(--art-a-ink)" paper="var(--art-a-paper)" ratio={w.url ? 1.6 : 2} title={`${w.title} — key visual`} />
         </div>
+        {(w.url || demo) && (
+          <div className={`${s.wrap} ${s.visit}`}>
+            {w.url ? (
+              <a href={w.url} target="_blank" rel="noopener" className={`${s.pill} ${s.pillInk}`}>
+                Visit the live site <ArrowUpRight />
+              </a>
+            ) : (
+              <Link href={demo!} className={`${s.pill} ${s.pillInk}`}>
+                Open the landing page <ArrowUpRight />
+              </Link>
+            )}
+            <span>{w.url ? new URL(w.url).hostname : "An interactive concept we designed for this project."}</span>
+          </div>
+        )}
 
         <section className={`${s.wrap} ${s.caseBlocks}`} aria-label="Problem and approach">
           <div className={s.caseBlock}>
@@ -103,7 +120,7 @@ export default async function CasePage({ params }: PageProps<"/work/[slug]">) {
         </div>
 
         <section className={`${s.wrap} ${s.process}`} aria-labelledby="steps-title">
-          <SecHead id="steps-title" title="How it went." note={`${w.duration}, with a team of ${w.team.toLowerCase()}.`} />
+          <SecHead id="steps-title" title="How it went." note={w.duration && w.team ? `${w.duration}, with a team of ${w.team.toLowerCase()}.` : undefined} />
           <ol className={s.steps} style={{ ["--cols" as string]: w.approach.length }}>
             {w.approach.map((a, i) => (
               <li key={a.title} className={s.step}>
@@ -136,16 +153,18 @@ export default async function CasePage({ params }: PageProps<"/work/[slug]">) {
           </div>
         </section>
 
-        <section className={`${s.wrap} ${s.voices}`} aria-label="Client quote">
-          <figure className={s.quoteFig}>
-            <blockquote className={s.quote}>“{w.quote.text}”</blockquote>
-            <figcaption className={s.quoteFoot}>
-              <span>
-                <b>{w.quote.author}</b> — {w.quote.role}
-              </span>
-            </figcaption>
-          </figure>
-        </section>
+        {w.quote && (
+          <section className={`${s.wrap} ${s.voices}`} aria-label="Client quote">
+            <figure className={s.quoteFig}>
+              <blockquote className={s.quote}>“{w.quote.text}”</blockquote>
+              <figcaption className={s.quoteFoot}>
+                <span>
+                  <b>{w.quote.author}</b> — {w.quote.role}
+                </span>
+              </figcaption>
+            </figure>
+          </section>
+        )}
 
         <section className={`${s.wrap} ${s.next}`} aria-labelledby="next-title">
           <div className={s.nextHead}>

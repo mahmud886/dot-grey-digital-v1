@@ -27,7 +27,7 @@ The `src/data/*.ts` files are thin typed wrappers around the JSON. Only edit the
 
 ## Common jobs
 
-**Add a project.** Copy an existing entry in `works.json`, give it a new unique `slug` (that becomes `/work/<slug>`), and fill every field. `category` must be one of `UI/UX`, `Web`, `Email`, `Branding`. `stats` are the numbers shown on cards and in "Outcomes." — use real ones. The first six projects in the file appear in the homepage reel. To show it on the industries page, add its slug to a sector in `src/site/agency.ts`.
+**Add a project.** Copy an existing entry in `works.json`, give it a new unique `slug` (that becomes `/work/<slug>`), and fill every field. `category` must be one of `UI/UX`, `Web`, `Email`, `Branding`. `stats` are the numbers shown on cards and in "Outcomes." — use real ones. The first seven projects in the file appear in the homepage reel. `url` (a live product), `quote`, `duration` and `team` are optional. For real screenshots, add webp files to `public/shots/<slug>/` and list them in `src/site/shared/shots.ts`; without them the project shows drawn concept visuals. Concept landing pages live in `src/demos` and are listed in `src/demos/registry.ts`. To show it on the industries page, add its slug to a sector in `src/site/agency.ts`.
 
 **Add real project screenshots.** Projects currently show coded "concept visual" mockups (`src/site/shared/ProjectMockup.tsx`, text in `src/site/shared/mockups.ts`). To use real images: put them in `public/work/<slug>/` (e.g. `cover.jpg`, `1.jpg`…), then in the card and case-study components replace `<ProjectMockup … />` with `next/image` pointing at those files. Keep images around 2400px wide, JPEG or WebP.
 
